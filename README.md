@@ -1,10 +1,10 @@
-[![arckhe-curso-assistente-voz — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/)
+[![arckhe-curso-assistente-voz — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/)
 
 # arckhe-curso-assistente-voz — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/
+**URL:** https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/
 
 ## Estrutura
 
@@ -20,7 +20,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-curso-assistente-voz)
 
 ---
