@@ -1,28 +1,29 @@
-[![arckhe-curso-assistente-voz — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/)
-
 # arckhe-curso-assistente-voz — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-curso-assistente-voz](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/](https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
-| `trilha1-jarvis-voz/` | Conteúdo publicado |
-| `trilha2-case-tars/` | Conteúdo publicado |
-| `trilha3-debate-show/` | Conteúdo publicado |
-| `trilha4-ligacoes/` | Conteúdo publicado |
+- `en`
+- `es`
+- `guia`
+- `i18n`
+- `index.html`
+- `trilha1-jarvis-voz`
+- `trilha2-case-tars`
+- `trilha3-debate-show`
+- `trilha4-ligacoes`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-assistente-voz/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-curso-assistente-voz)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-curso-assistente-voz](https://github.com/linnoff88-dev/arckhe-curso-assistente-voz)
+ARCKHÉ AI · [arckhe-curso-assistente-voz](https://github.com/linnoff88-dev/arckhe-curso-assistente-voz)
